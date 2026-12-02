@@ -52,9 +52,9 @@ Busco oportunidades de estágio em Desenvolvimento de Software, Desenvolvimento 
 
 ## 📫 Contato
 
-- LinkedIn: https://linkedin.com/in/thavyne-rodrigues
-- GitHub: https://github.com/thavyne-rodrigues
-- E-mail: thavynerodrigues48@gmail.com
+- 💼 [LinkedIn](https://linkedin.com/in/thavyne-rodrigues)
+- 💻 [GitHub](https://github.com/thavyne-rodrigues)
+- 📧 [E-mail](mailto:thavynerodrigues48@gmail.com)
 
 ---
 
