@@ -1,37 +1,63 @@
-# Olá! Eu sou a Thávyne Rodrigues 👋
 
-💻 Estudante de Gestão da Tecnologia da Informação  
-🎓 Técnica em Informática pelo IFTO  
-🚀 Desenvolvedora Web em formação
+<h1 align="center">Olá! Eu sou Thávyne Rodrigues 👋</h1>
 
-## Sobre mim
+<h3 align="center">
+  Estudante de Gestão da Tecnologia da Informação
+  | Desenvolvedora Full Stack em formação
+</h3>
 
-Sou estudante de Gestão da Tecnologia da Informação e Técnica em Informática.
-Tenho interesse em desenvolvimento de software e estou buscando aprimorar
-meus conhecimentos na criação de aplicações web.
+<p align="center">
+  Interessada em tecnologia, desenvolvimento de software
+  e construção de soluções digitais.
+</p>
 
-Atualmente, estou focada em aprender e praticar desenvolvimento Front-end
-e Back-end, construindo projetos para meu portfólio.
+---
 
-## Tecnologias
+## 💜 Sobre mim
 
-- HTML
-- CSS
+Sou estudante de Gestão da Tecnologia da Informação e Técnica em Informática pelo IFTO.
+
+Tenho interesse em desenvolvimento de software e estou construindo minha jornada na programação por meio de estudos e projetos práticos.
+
+Atualmente, estou aprimorando meus conhecimentos em desenvolvimento Web e explorando tecnologias para atuar como desenvolvedora Full Stack.
+
+- 🎓 Gestão da Tecnologia da Informação — UNOPAR.
+- 💻 Técnica em Informática — IFTO.
+- 🚀 Interesse em Desenvolvimento Full Stack.
+- 🎯 Buscando minha primeira oportunidade na área de tecnologia.
+
+## 🛠️ Tecnologias e conhecimentos
+
+**Conhecimentos atuais:**
+- HTML5
+- CSS3
 - JavaScript
+- Lógica de programação
 
-## Projetos
+**Em desenvolvimento:**
+- Back-end
+- Banco de dados e SQL
+- APIs
+- Python
+
+## 📂 Projetos
 
 - **Cyber Coffee:** projeto acadêmico de um site com temática gamer.
 - **Site de apoio aos animais:** projeto desenvolvido durante minha formação técnica.
 - **Organiza:** projeto pessoal em desenvolvimento, voltado à organização de tarefas e estudos.
 
-## Objetivo
+## 🎯 Objetivo profissional
 
-Meu objetivo é conquistar uma oportunidade de estágio em desenvolvimento
-de software, aprender com profissionais da área e evoluir como desenvolvedora.
+Busco oportunidades de estágio em Desenvolvimento de Software, Desenvolvimento Web e Tecnologia, com interesse em aprender, colaborar e desenvolver soluções reais.
 
-## Contato
+## 📫 Contato
 
-- [LinkedIn](https://linkedin.com/in/thavyne-rodrigues)
-- [GitHub](https://github.com/thavyne-rodrigues)
+- LinkedIn: https://linkedin.com/in/thavyne-rodrigues
+- GitHub: https://github.com/thavyne-rodrigues
 - E-mail: thavynerodrigues48@gmail.com
+
+---
+
+<p align="center">
+  Em constante aprendizado e evolução na tecnologia. 💜
+</p>
